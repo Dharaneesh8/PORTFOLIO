@@ -78,7 +78,7 @@ export const PROFILE = {
   name: 'Dharaneesh J',
   firstName: 'Dharaneesh',
   lastName: 'J',
-  headlineRole: 'AI & Data Science Engineer | Machine Learning & Analytics',
+ 
   headlineStack: 'Python · PyTorch · Scikit-learn · Power BI · Grafana',
   location: 'Tiruppur, Tamil Nadu, India',
   email: 'dharaneeshj8@gmail.com',
